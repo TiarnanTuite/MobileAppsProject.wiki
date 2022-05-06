@@ -6,5 +6,5 @@ On the login page there is clickable text under the login button that links you 
 
 Once you have your calories for your goals you can head over to the Macronutrient calculator using the menu or the text at the bottom of the page where you can get your exact protein, fats and carbohydrates to intake daily by entering your calories and weight.
 
-lastly we have a Members page containing Mock names and emails with a functioning search bar using the ionic search plugin which allows you to find individual members.My project is MyFitnessApp.
+lastly we have a Members page containing Mock names and emails with a functioning search bar using the ionic search plugin which allows you to find individual members.
 
